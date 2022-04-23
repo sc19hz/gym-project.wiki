@@ -4,5 +4,5 @@ This **wiki**, we prefer to call it a **notepad**. It is not instructions about 
 
 The contents of this wiki include: our group's functional survey and requirements analysis of the software, meeting minutes during the development process, iterative updates of the app and web pages, and follow-up testing.
 <div style="align: center">
-![logo](https://user-images.githubusercontent.com/80456998/164894556-18836e5c-f753-4254-933a-ead1453168b3.png)
+<img src="https://user-images.githubusercontent.com/80456998/164894556-18836e5c-f753-4254-933a-ead1453168b3.png">
 </div>
