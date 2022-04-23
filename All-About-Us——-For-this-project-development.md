@@ -1,3 +1,3 @@
 # About this wiki
 
-<font size=6>T</font>h
+This **wiki**, we prefer to call it a **notepad**. It is not a instructions about how to use the software()
