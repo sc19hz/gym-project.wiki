@@ -3,5 +3,15 @@ In accordance with agile development requirements, we organize bi-weekly offline
 **Meeting 1**
 The purpose of this meeting was to define the overall plan for this project.
 Related document:
-
 [Meeting 1.docx](https://github.com/sc19hz/gym-project/files/8608851/Meeting.1.docx)
+
+**Meeting 2**
+This meeting is to discuss the problems encountered in sprint1 and make a plan to solve them. Meanwhile，it also needed to make adjustments to the current arrangement in light of the actual situation.
+Related document:
+[Meeting 2.docx](https://github.com/sc19hz/gym-project/files/8608866/Meeting.2.docx)
+
+**Meeting 3**
+At this meeting, we discussed the work we had done and planned what we would like to do next. The discussion was mainly about the back-end implementation。
+Related document:
+[Meeting 4.docx](https://github.com/sc19hz/gym-project/files/8608876/Meeting.4.docx)
+
