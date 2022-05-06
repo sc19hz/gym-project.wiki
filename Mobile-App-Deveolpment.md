@@ -8,6 +8,7 @@ booking/reservation:
 <br/>
 customise functions:
 [app-customise.docx](https://github.com/sc19hz/gym-project/files/8637496/app-customise.docx)
+<br/>
 wallet interface:
 [app-wallet.docx](https://github.com/sc19hz/gym-project/files/8637501/app-wallet.docx)
 <br/>
@@ -15,4 +16,7 @@ personal profile:
 [app-profile.docx](https://github.com/sc19hz/gym-project/files/8637508/app-profile.docx)
 <br/>
 ## Initial realization
+We use vue/uniapp to develop Android apps
+Here is the precess of our development.
+[app-initial.docx](https://github.com/sc19hz/gym-project/files/8637522/app-initial.docx)
 
