@@ -4,3 +4,7 @@ In this agile development process, testing is constantly followed.In order to re
 <br/>
 In order to make the test results more clear and beautiful to display, we use allure as a platform to visualize the test results.<br/>
 **Test results display**:<br/>
+![t1](https://user-images.githubusercontent.com/80456998/167663855-e99f6092-b2d6-47d2-a2f1-0583535d674b.png)
+<br/>
+![t2](https://user-images.githubusercontent.com/80456998/167664182-9e81df3b-c46e-45b9-a192-8a6c339574d0.png)
+
